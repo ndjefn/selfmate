@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!SKILL.md
+!examples/
+!examples/demo.md
+!tests/
+!tests/scenarios.md
+!RESEARCH.md
+!examples/cards.tsv
