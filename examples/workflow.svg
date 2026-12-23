@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="958" viewBox="0 0 1080 958" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="title">Selfmate 个人助理系统流程图</title>
+  <desc id="desc">从日常对话识别多项需求，按授权参考已有个人档案，处理事务、辅助决策或推荐知识。可留存的记录进入私人档案，答题和实践分别关联两张成长图谱。复盘与用户纠正影响下一次回应。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#687d9b"/></marker>
+    <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#007465"/></marker>
+  </defs>
+  <rect width="1080" height="958" rx="26" fill="#f5f7fb"/>
+  <g fill="#172a43" font-weight="700">
+    <text x="38" y="55" font-size="32">个人助理系统流程</text>
+    <text x="1040" y="52" text-anchor="end" font-size="18" letter-spacing="3" fill="#52627a">SELFMATE</text>
+  </g>
+  <g fill="none" stroke="#687d9b" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M510 159V189"/>
+    <path d="M510 275V300H190Q180 300 180 310V332"/>
+    <path d="M510 275V332"/>
+    <path d="M510 275V300H830Q840 300 840 310V332"/>
+    <path d="M180 472V493Q180 503 190 503H315V526"/>
+    <path d="M510 472V526"/>
+    <path d="M840 472V493Q840 503 830 503H705V526"/>
+    <path d="M315 631V681"/><path d="M705 631V681"/>
+    <path d="M315 775V808"/><path d="M705 775V808"/>
+    <path d="M888 851H1019Q1032 851 1032 838V245Q1032 232 1019 232H858" stroke="#007465" stroke-dasharray="7 5" marker-end="url(#back)"/>
+  </g>
+  <g text-anchor="middle" fill="#172a43" font-size="20">
+    <rect x="166" y="80" width="688" height="79" rx="18" fill="#172a43"/>
+    <text x="510" y="113" font-size="25" fill="white" font-weight="700">日常对话</text>
+    <text x="510" y="142" fill="#d4e3fb">“买三脚架花了 120 元，周六想拍月亮，几点出门好？”</text>
+    <rect x="166" y="192" width="688" height="83" rx="18" fill="#e3eaf7"/>
+    <text x="510" y="226" font-size="24" font-weight="700">识别需求，确认可用信息</text>
+    <text x="510" y="256" fill="#435878">拆分事项 · 按授权参考目标、偏好和历史记录</text>
+    <rect x="28" y="335" width="304" height="137" rx="18" fill="white" stroke="#c5d5ed"/>
+    <rect x="358" y="335" width="304" height="137" rx="18" fill="white" stroke="#c5d5ed"/>
+    <rect x="688" y="335" width="304" height="137" rx="18" fill="white" stroke="#c5d5ed"/>
+    <g font-size="24" font-weight="700" fill="#284d89">
+      <text x="180" y="374">日常事务</text><text x="510" y="374">决策与自我观察</text><text x="840" y="374">每日知识推荐</text>
+    </g>
+    <g fill="#435878">
+      <text x="180" y="414">记账、待办、灵感、人脉</text><text x="180" y="445">确认结果与待办状态</text>
+      <text x="510" y="414">结合目标比较方案</text><text x="510" y="445">按需回顾行为与例外</text>
+      <text x="840" y="414">开启后按兴趣与难度选题</text><text x="840" y="445">案例、来源与三道自测</text>
+    </g>
+    <rect x="132" y="529" width="756" height="102" rx="18" fill="#203c62"/>
+    <text x="510" y="568" fill="white" font-size="25" font-weight="700">个人档案与长期记忆</text>
+    <text x="510" y="606" fill="#dfebfc">仅保留获准信息 · 标注日期和来源 · 可查阅、纠正、删除与导出</text>
+    <rect x="132" y="684" width="366" height="91" rx="18" fill="#e6e9ff"/>
+    <rect x="522" y="684" width="366" height="91" rx="18" fill="#d9f4ed"/>
+    <text x="315" y="720" font-size="24" font-weight="700" fill="#4753bd">知识图谱</text>
+    <text x="705" y="720" font-size="24" font-weight="700" fill="#007465">能力图谱</text>
+    <text x="315" y="754">解释和作答 → 理解了什么</text>
+    <text x="705" y="754">实践和结果 → 做到了什么</text>
+    <rect x="132" y="811" width="756" height="83" rx="18" fill="white" stroke="#87cabb"/>
+    <text x="510" y="845" font-size="24" fill="#007465" font-weight="700">结合反馈复盘</text>
+    <text x="510" y="875">参考进展、困难与本人纠正，调整后续建议和学习难度</text>
+    <text x="963" y="833" font-size="17" fill="#007465" font-weight="700">下次对话</text>
+    <text x="540" y="934" font-size="18" fill="#52627a">跨会话续接需要可用档案。定时通知还需宿主提供调度和发送权限。</text>
+  </g>
+</svg>
