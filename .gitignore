@@ -14,3 +14,10 @@
 !examples/ability.svg
 !examples/maps.mjs
 !examples/workflow.svg
+!local/
+!local/*.mjs
+!local/transcribe.py
+!local/README.md
+!tests/local.test.mjs
+!examples/sample.json
+!package.json

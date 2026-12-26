@@ -1,0 +1,9 @@
+[
+  {"type":"diary","date":"2026-05-01","source":"demo:1","text":"傍晚去河边拍月亮，照片偏暗。"},
+  {"type":"diary","date":"2026-05-01","source":"demo:2","text":"换了曝光参数，第二张清楚多了。"},
+  {"type":"summary","date":"2026-05-01","source":"demo:3","text":"尝试调整曝光。本人认为第二张更清楚，尚未复测。","refs":["S1","S2"],"tags":["摄影"]},
+  {"type":"task","date":"2026-05-01","source":"demo:4","text":"整理两张照片的参数","priority":"中","due":"2026-05-03"},
+  {"type":"expense","date":"2026-05-01","source":"demo:5","text":"公交","currency":"CNY","amount":"4.50"},
+  {"type":"knowledge","date":"2026-05-01","source":"demo:6","text":"能解释快门时间的影响","tags":["摄影","曝光"]},
+  {"type":"practice","date":"2026-05-01","source":"demo:7","text":"现场调整曝光，保留对比照片","tags":["现场拍摄"],"refs":["S2"]}
+]
